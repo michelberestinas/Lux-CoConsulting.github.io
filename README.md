@@ -1,1 +1,1 @@
-# Lux-CoConsulting.github.io
+# LuxCo.github.io
